@@ -12,6 +12,7 @@
 
 # class TelegramStealthExtractor:
 #     def __init__(self):
+# اینجا باید برید سرور و  بزارید ادرسشو و شماره تماس 
 #         # تنظیمات API - از my.telegram.org
 #         self.api_id = 1234567
 #         self.api_hash = "your_api_hash_here"
